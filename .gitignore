@@ -1,0 +1,25 @@
+# archived experiments
+old/
+
+# dataset docs (pdfs)
+data/docs/
+
+# secrets
+API_KEY
+.env
+*.key
+*.secret
+
+# model checkpoints — unblock specific files with !exception
+models/*
+!models/.gitkeep
+
+# heavy generated outputs — comment in if outputs grow large
+# outputs/*.png
+
+# python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+env/

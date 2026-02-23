@@ -1,0 +1,18 @@
+name: ml2
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python==3.11.9
+  - pandas
+  - numpy<2
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - openpyxl
+  - jupyterlab
+  - pip
+  - pip:
+    - scikit-learn-extra
+    - umap-learn
+    - hdbscan
